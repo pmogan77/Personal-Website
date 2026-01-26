@@ -5,11 +5,11 @@
   padding: 0;
   box-sizing: border-box;
   font-family: "Roboto Mono", sans-serif;
-  
+
   /* cursor: auto; */
 }
 
-body{
+body {
   color: white;
 }
 
@@ -43,14 +43,16 @@ body{
   overflow-y: visible;
 }
 
-.navbarContainer{
+.navbarContainer {
   height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-.side-navbar::-webkit-scrollbar, .side-navbar::-webkit-scrollbar-track,  .side-navbar::-webkit-scrollbar-thumb{
+.side-navbar::-webkit-scrollbar,
+.side-navbar::-webkit-scrollbar-track,
+.side-navbar::-webkit-scrollbar-thumb {
   display: none;
 }
 
@@ -63,11 +65,12 @@ body{
   color: white;
 }
 
-.side-navbar .nav3 a{
+.side-navbar .nav3 a {
   padding: 1vh 20px 1vh 20px;
 }
 
-.side-navbar a img:hover,.side-navbar a ion-icon:hover{
+.side-navbar a img:hover,
+.side-navbar a ion-icon:hover {
   color: #d22222 !important;
   cursor: pointer;
 }
@@ -79,7 +82,7 @@ body{
   width: 100vw;
 }
 
-.content-area{
+.content-area {
   margin-left: 10vw;
   display: flex;
   flex-wrap: wrap;
@@ -94,36 +97,34 @@ body{
     height: fit-content;
   }
 
-  h1{
+  h1 {
     font-size: 25px;
   }
 }
 
 @media all and (max-width: 858px) {
-  .intro{
+  .intro {
     margin-bottom: 70px;
   }
 
-  .content-area{
+  .content-area {
     margin-left: 15vw;
   }
-
 }
 
-.mobile_nav{
+.mobile_nav {
   display: none;
   position: sticky;
 }
 
 @media all and (max-width: 500px) {
-
-  .mobile_nav{
+  .mobile_nav {
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
   }
 
-  .side-navbar a{
+  .side-navbar a {
     padding: 0%;
     text-decoration: none;
     font-size: 25px;
@@ -142,19 +143,19 @@ body{
     width: 100vw;
   }
 
-  .nav1{
+  .nav1 {
     display: none;
   }
 
-  .nav2{
+  .nav2 {
     display: none;
   }
 
-  .nav3{
+  .nav3 {
     display: none;
   }
 
-  .content-area{
+  .content-area {
     margin-left: 0px;
     position: relative;
     margin-top: 35vh;

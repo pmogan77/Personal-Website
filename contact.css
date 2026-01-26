@@ -45,14 +45,16 @@ body {
   overflow-y: visible;
 }
 
-.navbarContainer{
+.navbarContainer {
   height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-.side-navbar::-webkit-scrollbar, .side-navbar::-webkit-scrollbar-track,  .side-navbar::-webkit-scrollbar-thumb{
+.side-navbar::-webkit-scrollbar,
+.side-navbar::-webkit-scrollbar-track,
+.side-navbar::-webkit-scrollbar-thumb {
   display: none;
 }
 
@@ -65,7 +67,7 @@ body {
   color: white;
 }
 
-.side-navbar .nav3 a{
+.side-navbar .nav3 a {
   padding: 1vh 20px 1vh 20px;
 }
 
@@ -161,9 +163,9 @@ input[type="submit"] {
   margin-bottom: 15px;
 }
 
-input[type="submit"]:hover{
-    text-decoration: underline;
-    text-decoration-color: black;
+input[type="submit"]:hover {
+  text-decoration: underline;
+  text-decoration-color: black;
 }
 
 h1 {
@@ -218,10 +220,9 @@ textarea {
   textarea {
     max-width: 250px;
   }
-  .background-area{
-      overflow-y: scroll;
+  .background-area {
+    overflow-y: scroll;
   }
-
 }
 
 @media all and (min-width: 566px) {
@@ -230,20 +231,19 @@ textarea {
   }
 }
 
-.mobile_nav{
+.mobile_nav {
   display: none;
   position: sticky;
 }
 
 @media all and (max-width: 500px) {
-
-  .mobile_nav{
+  .mobile_nav {
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
   }
 
-  .side-navbar a{
+  .side-navbar a {
     padding: 0%;
     text-decoration: none;
     font-size: 25px;
@@ -262,19 +262,19 @@ textarea {
     width: 100vw;
   }
 
-  .nav1{
+  .nav1 {
     display: none;
   }
 
-  .nav2{
+  .nav2 {
     display: none;
   }
 
-  .nav3{
+  .nav3 {
     display: none;
   }
 
-  .content-area{
+  .content-area {
     margin-left: 0px;
     position: relative;
     margin-top: 5vh;
@@ -282,11 +282,11 @@ textarea {
     padding-right: 0px;
   }
 
-  h3{
+  h3 {
     margin-top: 50px;
   }
 }
 
-h3{
+h3 {
   min-width: 130px;
 }

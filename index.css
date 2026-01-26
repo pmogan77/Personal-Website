@@ -5,11 +5,11 @@
   padding: 0;
   box-sizing: border-box;
   font-family: "Roboto Mono", sans-serif;
-  
+
   /* cursor: auto; */
 }
 
-body{
+body {
   color: white;
   overflow-x: hidden;
 }
@@ -44,14 +44,16 @@ body{
   overflow-y: visible;
 }
 
-.navbarContainer{
+.navbarContainer {
   height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-.side-navbar::-webkit-scrollbar, .side-navbar::-webkit-scrollbar-track,  .side-navbar::-webkit-scrollbar-thumb{
+.side-navbar::-webkit-scrollbar,
+.side-navbar::-webkit-scrollbar-track,
+.side-navbar::-webkit-scrollbar-thumb {
   display: none;
 }
 
@@ -64,35 +66,27 @@ body{
   color: white;
 }
 
-.side-navbar .nav3 a{
+.side-navbar .nav3 a {
   padding: 1vh 20px 1vh 20px;
 }
 
-.side-navbar a img:hover,.side-navbar a ion-icon:hover{
+.side-navbar a img:hover,
+.side-navbar a ion-icon:hover {
   color: #d22222 !important;
   cursor: pointer;
 }
 
 /* SIDEBAR END */
 
-
-
-
-
-
-canvas{
-  cursor: -webkit-grab; 
+canvas {
+  cursor: -webkit-grab;
   cursor: grab;
 }
 
-canvas:active{
-  cursor: -webkit-grabbing; 
+canvas:active {
+  cursor: -webkit-grabbing;
   cursor: grabbing;
 }
-
-
-
-
 
 .background-area {
   display: inline-block;
@@ -101,7 +95,7 @@ canvas:active{
   width: 100vw;
 }
 
-.content-area{
+.content-area {
   margin-left: 8vw;
   margin-top: 15vh;
   /* border: 2px solid lightblue; */
@@ -109,13 +103,13 @@ canvas:active{
   word-break: break-all;
 }
 
-.introToMe{
+.introToMe {
   margin-top: 45vh;
   font-size: 30px;
   position: relative;
 }
 
-.loading{
+.loading {
   text-align: center;
   animation: blinker 1s linear infinite;
 }
@@ -126,67 +120,50 @@ canvas:active{
   }
 }
 
-.model{
+.model {
   position: absolute;
   /* border: 2px solid red; */
   right: 0;
   transform: translateY(-350px);
 }
 
-.typed{
-    display: inline-block;
+.typed {
+  display: inline-block;
 }
 
 .typed-cursor {
-    font-size: 70px;
-    color: #d22222;
+  font-size: 70px;
+  color: #d22222;
 }
 
 @media all and (max-width: 858px) {
-  .introToMe{
+  .introToMe {
     margin-bottom: 70px;
     margin-top: 20px;
     margin-left: 10px;
   }
 
-  .content-area{
+  .content-area {
     margin-left: 15vw;
     margin-top: 1vh;
   }
 
-  .model{
+  .model {
     position: relative;
-    transform: translate(0px,0px);
-    transform: scale(.6,.6);
+    transform: translate(0px, 0px);
+    transform: scale(0.6, 0.6);
     overflow: hidden;
   }
 
-  canvas{
+  canvas {
     margin: 0px;
     padding: 0px;
   }
-
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* PAGE INTRODUCTION */
 
-.intro{
+.intro {
   background: black;
   position: fixed;
   top: 0;
@@ -199,12 +176,12 @@ canvas:active{
   justify-content: center;
 }
 
-.intro-text{
+.intro-text {
   color: white;
   font-size: 4vw;
 }
 
-.slider{
+.slider {
   background: #d22222;
   position: fixed;
   top: 0;
@@ -215,30 +192,29 @@ canvas:active{
   transform: translateY(100%);
 }
 
-.hide{
+.hide {
   background: black;
   overflow: hidden;
 }
 
-.hide span{
+.hide span {
   display: inline-block;
   transform: translateY(100%);
 }
 
-.mobile_nav{
+.mobile_nav {
   display: none;
   position: sticky;
 }
 
 @media all and (max-width: 500px) {
-
-  .mobile_nav{
+  .mobile_nav {
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
   }
 
-  .side-navbar a{
+  .side-navbar a {
     padding: 0%;
     text-decoration: none;
     font-size: 25px;
@@ -258,19 +234,19 @@ canvas:active{
     width: 100vw;
   }
 
-  .nav1{
+  .nav1 {
     display: none;
   }
 
-  .nav2{
+  .nav2 {
     display: none;
   }
 
-  .nav3{
+  .nav3 {
     display: none;
   }
 
-  .content-area{
+  .content-area {
     margin-left: 0px;
     position: relative;
     margin-top: 5vh;

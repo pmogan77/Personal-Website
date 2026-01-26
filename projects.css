@@ -44,14 +44,16 @@ body {
   overflow-y: visible;
 }
 
-.navbarContainer{
+.navbarContainer {
   height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-.side-navbar::-webkit-scrollbar, .side-navbar::-webkit-scrollbar-track,  .side-navbar::-webkit-scrollbar-thumb{
+.side-navbar::-webkit-scrollbar,
+.side-navbar::-webkit-scrollbar-track,
+.side-navbar::-webkit-scrollbar-thumb {
   display: none;
 }
 
@@ -64,7 +66,7 @@ body {
   color: white;
 }
 
-.side-navbar .nav3 a{
+.side-navbar .nav3 a {
   padding: 1vh 20px 1vh 20px;
 }
 
@@ -91,17 +93,16 @@ body {
   align-items: stretch;
 }
 
-.lang_container{
-    width: 500px;
-    height: 500px;
-    margin-top: 50px;
+.lang_container {
+  width: 500px;
+  height: 500px;
+  margin-top: 50px;
 }
 
 .projects_container {
   padding: 30px;
   width: 1000px;
   overflow: hidden;
-  
 }
 
 @media all and (max-width: 1005px) {
@@ -116,13 +117,13 @@ body {
   }
 }
 
-.row{
-    display: inline-block;
-    margin-bottom: 20px;
-    font-weight: bolder;
-    
-    border-left: 2px solid white;
-    padding-left: 30px;
+.row {
+  display: inline-block;
+  margin-bottom: 20px;
+  font-weight: bolder;
+
+  border-left: 2px solid white;
+  padding-left: 30px;
 }
 
 h1 {
@@ -140,54 +141,56 @@ h4 {
     max-width: 350px;
   }
 
-  .background-area{
-      overflow-y: scroll;
+  .background-area {
+    overflow-y: scroll;
   }
-
 }
 
 @media all and (max-width: 1125px) {
-    .lang_container{
-        margin-bottom: 50px;
-    }
-  
-  }
-
-.projectCard{
-    display: flex;
-    align-items: center;
-    flex-wrap: nowrap;
+  .lang_container {
     margin-bottom: 50px;
-    cursor: pointer !important;
+  }
 }
 
-.projectCard, .projectCard img, .projectCard div, .projectCard div h2, .projectCard div h3, .projectCard div p{
-    cursor: pointer !important;
+.projectCard {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  margin-bottom: 50px;
+  cursor: pointer !important;
 }
 
-.projectCard img{
-    margin-bottom: 10px;
-    margin-right: 100px;
+.projectCard,
+.projectCard img,
+.projectCard div,
+.projectCard div h2,
+.projectCard div h3,
+.projectCard div p {
+  cursor: pointer !important;
 }
 
-.projectCard:hover{
-    text-decoration: underline;
+.projectCard img {
+  margin-bottom: 10px;
+  margin-right: 100px;
 }
 
-.mobile_nav{
+.projectCard:hover {
+  text-decoration: underline;
+}
+
+.mobile_nav {
   display: none;
   position: sticky;
 }
 
 @media all and (max-width: 500px) {
-
-  .mobile_nav{
+  .mobile_nav {
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
   }
 
-  .side-navbar a{
+  .side-navbar a {
     padding: 0%;
     text-decoration: none;
     font-size: 25px;
@@ -206,44 +209,42 @@ h4 {
     width: 100vw;
   }
 
-  .nav1{
+  .nav1 {
     display: none;
   }
 
-  .nav2{
+  .nav2 {
     display: none;
   }
 
-  .nav3{
+  .nav3 {
     display: none;
   }
 
-  .content-area{
+  .content-area {
     margin-left: 0px;
     position: relative;
     margin-top: 10vh;
     padding-left: 20px;
     padding-right: 20px;
   }
-  
-  h2{
+
+  h2 {
     font-size: 8vw !important;
   }
 
-  
-  h3{
+  h3 {
     font-size: 5vw !important;
   }
-  
-  .row{
+
+  .row {
     font-size: 3.5vw !important;
   }
 
-  .projects_container h1{
+  .projects_container h1 {
     font-size: 12vw !important;
   }
 }
-
 
 @media (max-width: 700px) {
   .projectCard {

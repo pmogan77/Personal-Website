@@ -44,14 +44,16 @@ body {
   overflow-y: visible;
 }
 
-.navbarContainer{
+.navbarContainer {
   height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-.side-navbar::-webkit-scrollbar, .side-navbar::-webkit-scrollbar-track,  .side-navbar::-webkit-scrollbar-thumb{
+.side-navbar::-webkit-scrollbar,
+.side-navbar::-webkit-scrollbar-track,
+.side-navbar::-webkit-scrollbar-thumb {
   display: none;
 }
 
@@ -64,7 +66,7 @@ body {
   color: white;
 }
 
-.side-navbar .nav3 a{
+.side-navbar .nav3 a {
   padding: 1vh 20px 1vh 20px;
 }
 
@@ -87,10 +89,9 @@ body {
   margin-left: 10vw;
   display: flex;
   flex-wrap: wrap;
-  justify-content:stretch;
+  justify-content: stretch;
   align-items: stretch;
 }
-
 
 .skills_container {
   background-color: rgba(255, 255, 255, 0.619);
@@ -109,16 +110,17 @@ body {
 }
 
 @media all and (max-width: 858px) {
-  .content-area, .typed {
+  .content-area,
+  .typed {
     margin-left: 15vw !important;
   }
 }
 
-.row{
-    display: inline-block;
-    margin-right: 50px;
-    margin-bottom: 20px;
-    font-weight: bolder;
+.row {
+  display: inline-block;
+  margin-right: 50px;
+  margin-bottom: 20px;
+  font-weight: bolder;
 }
 
 h1 {
@@ -127,9 +129,9 @@ h1 {
   color: black;
 }
 
-li{
-    color: white;
-    font-weight: bolder;
+li {
+  color: white;
+  font-weight: bolder;
 }
 
 h4 {
@@ -137,15 +139,13 @@ h4 {
   font-size: 30px;
 }
 @media all and (max-width: 566px) {
-
-  .background-area{
-      overflow-y: scroll;
+  .background-area {
+    overflow-y: scroll;
   }
-
 }
 
-.typed{
-  word-break:break-all;
+.typed {
+  word-break: break-all;
   display: inline-block;
 }
 
@@ -156,20 +156,19 @@ h4 {
   word-break: break-all;
 }
 
-.mobile_nav{
+.mobile_nav {
   display: none;
   position: sticky;
 }
 
 @media all and (max-width: 500px) {
-
-  .mobile_nav{
+  .mobile_nav {
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
   }
 
-  .side-navbar a{
+  .side-navbar a {
     padding: 0%;
     text-decoration: none;
     font-size: 25px;
@@ -188,29 +187,29 @@ h4 {
     width: 100vw;
   }
 
-  .nav1{
+  .nav1 {
     display: none;
   }
 
-  .nav2{
+  .nav2 {
     display: none;
   }
 
-  .nav3{
+  .nav3 {
     display: none;
   }
 
-  .content-area{
+  .content-area {
     margin-left: 0px !important;
     position: relative;
     margin-top: 0vh;
   }
 
-  .groupCol{
+  .groupCol {
     margin-right: 0px !important;
   }
 
-  .typed{
+  .typed {
     margin-left: 0px !important;
     margin-bottom: 0px !important;
     padding: 20px;
@@ -220,7 +219,7 @@ h4 {
 
 .bullet-list {
   list-style-position: outside; /* key */
-  padding-left: 1.2em;          /* controls bullet → text distance */
+  padding-left: 1.2em; /* controls bullet → text distance */
   margin: 0;
 }
 

@@ -46,14 +46,16 @@ body {
   overflow-y: visible;
 }
 
-.navbarContainer{
+.navbarContainer {
   height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-.side-navbar::-webkit-scrollbar, .side-navbar::-webkit-scrollbar-track,  .side-navbar::-webkit-scrollbar-thumb{
+.side-navbar::-webkit-scrollbar,
+.side-navbar::-webkit-scrollbar-track,
+.side-navbar::-webkit-scrollbar-thumb {
   display: none;
 }
 
@@ -66,7 +68,7 @@ body {
   color: white;
 }
 
-.side-navbar .nav3 a{
+.side-navbar .nav3 a {
   padding: 1vh 20px 1vh 20px;
 }
 
@@ -93,11 +95,11 @@ body {
   align-items: stretch;
 }
 
-.lang_container{
-    width: 500px;
-    height: 500px;
-    top: 50px;
-    position: sticky;
+.lang_container {
+  width: 500px;
+  height: 500px;
+  top: 50px;
+  position: sticky;
 }
 
 .skills_container {
@@ -105,7 +107,6 @@ body {
   padding: 30px;
   width: 550px;
   overflow-wrap: anywhere;
-  
 }
 
 @media all and (max-width: 1005px) {
@@ -115,7 +116,7 @@ body {
 }
 
 @media all and (max-width: 1125px) {
-  .lang_container{
+  .lang_container {
     position: relative;
     margin-top: 50px;
     top: 0px;
@@ -128,11 +129,11 @@ body {
   }
 }
 
-.row{
-    display: inline-block;
-    margin-right: 50px;
-    margin-bottom: 20px;
-    font-weight: bolder;
+.row {
+  display: inline-block;
+  margin-right: 50px;
+  margin-bottom: 20px;
+  font-weight: bolder;
 }
 
 h1 {
@@ -147,7 +148,7 @@ h4 {
 }
 
 .education {
-  color: #000; 
+  color: #000;
   font-size: 20px;
   text-decoration: underline;
 }
@@ -156,37 +157,34 @@ h4 {
     max-width: 350px;
   }
 
-  .background-area{
-      overflow-y: scroll;
+  .background-area {
+    overflow-y: scroll;
   }
-
 }
 
 @media all and (max-width: 1125px) {
-    .lang_container{
-        margin-bottom: 50px;
-    }
-  
+  .lang_container {
+    margin-bottom: 50px;
   }
+}
 
-text{
+text {
   cursor: pointer !important;
 }
 
-.mobile_nav{
+.mobile_nav {
   display: none;
   position: sticky;
 }
 
 @media all and (max-width: 500px) {
-
-  .mobile_nav{
+  .mobile_nav {
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
   }
 
-  .side-navbar a{
+  .side-navbar a {
     padding: 0%;
     text-decoration: none;
     font-size: 25px;
@@ -205,19 +203,19 @@ text{
     width: 100vw;
   }
 
-  .nav1{
+  .nav1 {
     display: none;
   }
 
-  .nav2{
+  .nav2 {
     display: none;
   }
 
-  .nav3{
+  .nav3 {
     display: none;
   }
 
-  .content-area{
+  .content-area {
     margin-left: 0px;
     position: relative;
     margin-top: 20vh;
