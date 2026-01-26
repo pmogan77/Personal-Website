@@ -11,6 +11,10 @@
     { "source": "/store", "destination": "store.html" },
     { "source": "/medical", "destination": "/medical.html" },
     { "source": "/vocab", "destination": "/vocab.css" },
-    { "source": "/covid", "destination": "/covid.html" }
+    { "source": "/covid", "destination": "/covid.html" },
+    { "source": "/bert", "destination": "/bert.html" },
+    { "source": "/compiler", "destination": "/compiler.html" },
+    { "source": "/llmrouterpaper", "destination": "/llmrouterpaper.html" },
+    { "source": "/llmrouter", "destination": "/llmrouter.html" }
   ]
 }
