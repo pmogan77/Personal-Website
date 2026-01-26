@@ -135,8 +135,10 @@
             <span>
               <h1><span style="text-decoration: underline">Role</span>():</h1>
               <span class="row">
-                <li>Compiler Engineer (Lexer, Parser, and code generator)</li>
-                <li>Core Routing Developer</li>
+                <ul class="bullet-list">
+                  <li>Compiler Engineer (Lexer, Parser, and code generator)</li>
+                  <li>Core Routing Developer</li>
+                </ul>
               </span>
             </span>
 
@@ -145,10 +147,12 @@
                 <span style="text-decoration: underline">Languages</span>():
               </h1>
               <span class="Description">
-                <li>C</li>
-                <li>YACC</li>
-                <li>Lex</li>
-                <li>x86 Assembly</li>
+                <ul class="bullet-list">
+                  <li>C</li>
+                  <li>YACC</li>
+                  <li>Lex</li>
+                  <li>x86 Assembly</li>
+                </ul>
               </span>
             </span>
 
@@ -157,6 +161,7 @@
                 <span style="text-decoration: underline">Description</span>():
               </h1>
               <span class="Links">
+                <ul class="bullet-list">
                 <li>
                   Implemented a full Pascal compiler targeting x86-64 assembly
                 </li>
@@ -174,6 +179,7 @@
                   Optimized pointer code generation, reducing assembly size by
                   ~30%
                 </li>
+                </ul>
               </span>
             </span>
           </div>
@@ -182,13 +188,25 @@
             <span>
               <h1><span style="text-decoration: underline">Tools</span>():</h1>
               <span class="row">
+                <ul class="bullet-list">
                 <li>YACC</li>
                 <li>Lex</li>
+                </ul>
               </span>
             </span>
 
             <span>
-              <span class="Description"> </span>
+              <h1><span style="text-decoration: underline">Links</span>():</h1>
+              <span class="Description private-only">
+                <ion-icon
+                  name="lock-closed-outline"
+                  style="font-size: 30px; opacity: 0.7"
+                  title="Code not publicly available"
+                ></ion-icon>
+                <span class="private-note">
+                  Code available upon request (course policy)
+                </span>
+              </span>
             </span>
           </div>
         </div>
@@ -225,7 +243,7 @@
         { opacity: 0, translateX: "-200px", duration: 2, stagger: 0.25 },
         "+=2",
       );
-      tl.from("li, .Description a ion-icon", {
+      tl.from("li, .Description ion-icon, .private-note", {
         opacity: 0,
         duration: 2,
         stagger: 0.05,

@@ -218,3 +218,13 @@ h4 {
     margin-top: 10vh !important;
   }
 }
+
+.bullet-list {
+  list-style-position: outside; /* key */
+  padding-left: 1.2em;          /* controls bullet → text distance */
+  margin: 0;
+}
+
+.bullet-list li {
+  margin-bottom: 6px;
+}
