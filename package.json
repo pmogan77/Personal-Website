@@ -16,5 +16,8 @@
     "pretty": "prettier --write \"server.js\" \"./**/*.html\" \"./**/*.css\""
   },
   "author": "",
-  "license": "ISC"
+  "license": "ISC",
+  "engines": {
+    "node": ">=24"
+  }
 }
