@@ -196,6 +196,67 @@ app.get(["/covid","/covid.html"], (req,res)=>{
       }); 
 })
 
+app.get(["/llmrouter","/llmrouter.html"], (req,res)=>{
+
+      fs.readFile(startPath + '/llmrouter.html', "utf-8", (err, data) => {
+            if (err) {
+                  console.log(err);
+                  res.redirect('/404');
+            }
+            else
+            {
+                  res.writeHead(200, { "Content-type": "text/html" });
+                  res.end(data);
+            }
+      }); 
+})
+
+
+app.get(["/llmrouterpaper","/llmrouterpaper.pdf"], (req,res)=>{
+
+      fs.readFile(startPath + '/llmrouterpaper.pdf', (err, data) => {
+            if (err) {
+                  console.log(err);
+                  res.redirect('/404');
+            }
+            else
+            {
+                  res.writeHead(200, { "Content-type": "application/pdf" });
+                  res.end(data);
+            }
+      }); 
+})
+
+app.get(["/compiler","/compiler.html"], (req,res)=>{
+
+      fs.readFile(startPath + '/compiler.html', "utf-8", (err, data) => {
+            if (err) {
+                  console.log(err);
+                  res.redirect('/404');
+            }
+            else
+            {
+                  res.writeHead(200, { "Content-type": "text/html" });
+                  res.end(data);
+            }
+      }); 
+})
+
+app.get(["/bert","/bert.html"], (req,res)=>{
+
+      fs.readFile(startPath + '/bert.html', "utf-8", (err, data) => {
+            if (err) {
+                  console.log(err);
+                  res.redirect('/404');
+            }
+            else
+            {
+                  res.writeHead(200, { "Content-type": "text/html" });
+                  res.end(data);
+            }
+      }); 
+})
+
 // app.get(["/test","/test.html"], (req,res)=>{
 
 //       fs.readFile(startPath + '/test.html', "utf-8", (err, data) => {

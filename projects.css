@@ -6,7 +6,7 @@
   box-sizing: border-box;
   font-family: "Roboto Mono", sans-serif;
 
-  cursor: auto;
+  /* cursor: auto; */
 }
 
 body {
@@ -156,7 +156,7 @@ h4 {
 .projectCard{
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     margin-bottom: 50px;
     cursor: pointer !important;
 }
@@ -241,5 +241,16 @@ h4 {
 
   .projects_container h1{
     font-size: 12vw !important;
+  }
+}
+
+
+@media (max-width: 700px) {
+  .projectCard {
+    flex-wrap: wrap;
+  }
+
+  .projectCard img {
+    margin-right: 0;
   }
 }

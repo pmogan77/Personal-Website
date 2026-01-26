@@ -6,7 +6,7 @@
   box-sizing: border-box;
   font-family: "Roboto Mono", sans-serif;
 
-  cursor: auto;
+  /* cursor: auto; */
 }
 
 body {
@@ -223,5 +223,47 @@ text{
     margin-top: 20vh;
     padding-left: 20px;
     padding-right: 20px;
+  }
+}
+
+.college {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.college > li {
+  margin-bottom: 12px;
+}
+
+.nested {
+  margin-left: 24px;
+  margin-top: 6px;
+  list-style-type: circle;
+}
+
+.nested li {
+  margin: 4px 0;
+}
+
+.skills-columns {
+  display: flex;
+  gap: 50px;
+  margin-top: 10px;
+}
+
+.skills-col {
+  list-style-type: circle;
+  padding-left: 20px;
+  font-weight: bolder;
+}
+
+.skills-col li {
+  margin-bottom: 6px;
+}
+
+@media (max-width: 600px) {
+  .skills-columns {
+    flex-direction: column;
+    gap: 10px;
   }
 }

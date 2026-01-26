@@ -88,9 +88,35 @@
 
             <h1 style="color: #d22222; margin-top: 30px; margin-bottom: 30px; text-align: center;">Projects()</h1>
 
+            <div class="projectCard">
+                <img src="/img/route.jpg" width="200px" style="border-radius: 0%;"></img>
+                <div class="row">
+                    <h2 style="color: #d22222; font-weight: bolder; font-size: 35px;">LLM Router</h2>
+                    <h3 style="color: rgba(255, 255, 255, 0.36);">//2025 - Vector DB</h3>
+                    <p>Developed a smart LLM router wrt to task complexity and comptue resources.</p>
+                </div>
+            </div>
+            
+            <div class="projectCard">
+                <img src="/img/compiler.png" width="200px" style="border-radius: 0%;"></img>
+                <div class="row">
+                    <h2 style="color: #d22222; font-weight: bolder; font-size: 35px;">Pascal Compiler</h2>
+                    <h3 style="color: rgba(255, 255, 255, 0.36);">//2024 - Compilers</h3>
+                    <p>Developed a compiler for Pascal using Lex/YACC/C.</p>
+                </div>
+            </div>
+
+            <div class="projectCard">
+                <img src="/img/bert.png" width="200px" style="border-radius: 0%;"></img>
+                <div class="row">
+                    <h2 style="color: #d22222; font-weight: bolder; font-size: 35px;">BERT-Style Transformer Encoder</h2>
+                    <h3 style="color: rgba(255, 255, 255, 0.36);">//2024 - NLP</h3>
+                    <p>Developed an encoder trained to perform language modeling tasks.</p>
+                </div>
+            </div>
         
             <div class="projectCard">
-                <img src="/img/medlogo.png" width="200px" style="border-radius: 0%;"></img>
+                <img src="/img/medical.png" width="200px" style="border-radius: 0%;"></img>
                 <div class="row">
                     <h2 style="color: #d22222; font-weight: bolder; font-size: 35px;">Medical Application</h2>
                     <h3 style="color: rgba(255, 255, 255, 0.36);">//2021 - CS3</h3>
@@ -108,7 +134,7 @@
             </div>
             
             <div class="projectCard">
-                <img src="/img/vocablogo.png" width="200px"></img>
+                <img src="/img/crawl.png" width="200px"></img>
                 <div class="row">
                     <h2 style="color: #d22222; font-weight: bolder; font-size: 35px;">Vocab Scraper</h2>
                     <h3 style="color: rgba(255, 255, 255, 0.36);">//2021 - Personal</h3>
@@ -145,6 +171,9 @@
                 var selected = event.target.closest('.projectCard').innerText.split('\n')[0];
 
                 var mapLinks = new Map();
+                mapLinks.set('LLM Router', '/llmrouter');
+                mapLinks.set('Pascal Compiler', '/compiler');
+                mapLinks.set('BERT-Style Transformer Encoder', '/bert');
                 mapLinks.set('EduPortal', '/eduportal');
                 mapLinks.set('Store Price Comparision', '/store');
                 mapLinks.set('Medical Application', '/medical');
