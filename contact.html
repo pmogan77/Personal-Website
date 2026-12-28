@@ -132,48 +132,87 @@
           </h4>
 
           <form>
-            <input type="text" class="name" placeholder="Name" required />
-            <input type="email" class="email" placeholder="Email" required />
+            <input
+              type="text"
+              class="name"
+              placeholder="Name"
+              maxlength="100"
+              required
+            />
+            <input
+              type="email"
+              class="email"
+              placeholder="Email"
+              maxlength="254"
+              required
+            />
             <br />
-            <input type="text" class="subject" placeholder="Subject" required />
+            <input
+              type="text"
+              class="subject"
+              placeholder="Subject"
+              maxlength="150"
+              required
+            />
             <br />
             <textarea
               rows="8"
               cols="50"
               placeholder="Enter  Message..."
+              maxlength="5000"
               style="resize: none"
               required
             ></textarea>
             <br />
+            <!-- Spam trap: hidden from people, filled in by bots -->
+            <div hidden>
+              <input
+                type="text"
+                name="website"
+                class="website"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+            </div>
+            <p class="form_status" role="alert" style="color: #1b191c"></p>
             <input type="submit" style="cursor: pointer" value="Send Message" />
           </form>
 
-          <script src="https://smtpjs.com/v3/smtp.js"></script>
           <script>
-            document.querySelector("form").addEventListener("submit", (e) => {
+            const form = document.querySelector("form");
+            form.addEventListener("submit", async (e) => {
               e.preventDefault();
-
-              var name = document.querySelector(".name").value;
-              var email = document.querySelector(".email").value;
-              var subject = document.querySelector(".subject").value;
-              var message = document.querySelector("textarea").value;
-
-              Email.send({
-                SecureToken: "32a25143-b94a-4724-912b-c2302075dfcc",
-                To: "pmogan77@gmail.com",
-                From: "junkmail748596@gmail.com",
-                Subject: "Profile Message from: " + name,
-                Body: `Name: ${name} <br> Email: ${email} <br> Subject: ${subject} <br> Message: ${message}`,
-              }).then((message) => {
-                alert("Mail Succesfully Sent");
-                document.querySelector(".contact_container").innerHTML = "";
-                document
-                  .querySelector(".contact_container")
-                  .insertAdjacentHTML(
-                    "afterbegin",
-                    "<h3>Thank you for submitting! I will get back to you soon.</h3>",
-                  );
-              });
+              const button = form.querySelector('input[type="submit"]');
+              const status = form.querySelector(".form_status");
+              const value = (selector) => form.querySelector(selector).value;
+              button.disabled = true;
+              button.value = "Sending...";
+              status.textContent = "";
+              try {
+                const response = await fetch("/api/contact", {
+                  method: "POST",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({
+                    name: value(".name"),
+                    email: value(".email"),
+                    subject: value(".subject"),
+                    message: value("textarea"),
+                    website: value(".website"),
+                  }),
+                });
+                const result = await response.json().catch(() => ({}));
+                if (!response.ok || !result.ok) {
+                  throw new Error(result.error || "Message could not be sent.");
+                }
+                document.querySelector(".contact_container").innerHTML =
+                  "<h3>Thank you for submitting! I will get back to you soon.</h3>";
+              } catch (err) {
+                status.textContent =
+                  err.message + " Please try again, or message me on LinkedIn.";
+                button.disabled = false;
+                button.value = "Send Message";
+              }
             });
           </script>
         </div>
